@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420" font-family="'Courier New', monospace" font-size="12">
+<defs>
+  <marker id="ah" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#2176AE"/></marker>
+  <marker id="ah_bwd" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#C0392B"/></marker>
+  <marker id="ah_brd" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#7F8C8D"/></marker>
+  <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.15"/></filter>
+</defs>
+<rect width="980" height="420" fill="#F8F9FA"/>
+<text x="490" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#212529">Paket 2: ARP Reply (Unicast)</text>
+<text x="490" y="38" text-anchor="middle" font-size="11" font-weight="normal" fill="#6C757D">Router → PC: „Ich bin 192.168.1.1, MAC: 11:22:33:44:55:66"</text>
+<rect x="30" y="55" width="200" height="56" fill="#D0E8FF" stroke="#2176AE" stroke-width="1.5" rx="8" filter="url(#shadow)"/>
+<rect x="112" y="63" width="36" height="24" fill="#FFFFFF" stroke="#2176AE" stroke-width="1.5" rx="3" />
+<rect x="124" y="87" width="12" height="6" fill="#2176AE" stroke="#2176AE" stroke-width="1.5" rx="6" />
+<rect x="120" y="93" width="20" height="3" fill="#2176AE" stroke="#2176AE" stroke-width="1.5" rx="6" />
+<text x="130" y="107" text-anchor="middle" font-size="11" font-weight="bold" fill="#2176AE">Dein PC</text>
+<rect x="30" y="121" width="200" height="38" fill="#AED9E0" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="130" y="135" text-anchor="middle" font-size="9" font-weight="bold" fill="#212529">HTTP / DNS</text>
+<rect x="30" y="159" width="200" height="38" fill="#B8D8BE" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="130" y="173" text-anchor="middle" font-size="9" font-weight="bold" fill="#212529">TCP / UDP</text>
+<text x="130" y="185" text-anchor="middle" font-size="8" font-weight="normal" fill="#6C757D">src: ephemeral</text>
+<text x="130" y="196" text-anchor="middle" font-size="8" font-weight="normal" fill="#6C757D">dst: 53 / 443</text>
+<rect x="30" y="197" width="200" height="38" fill="#FAE3B0" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="130" y="211" text-anchor="middle" font-size="9" font-weight="bold" fill="#212529">IP</text>
+<text x="130" y="223" text-anchor="middle" font-size="8" font-weight="normal" fill="#6C757D">src: 192.168.1.42</text>
+<text x="130" y="234" text-anchor="middle" font-size="8" font-weight="normal" fill="#6C757D">dst: Ziel-IP</text>
+<rect x="30" y="235" width="200" height="38" fill="#F4C2C2" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="130" y="249" text-anchor="middle" font-size="9" font-weight="bold" fill="#212529">Ethernet</text>
+<text x="130" y="261" text-anchor="middle" font-size="8" font-weight="normal" fill="#6C757D">src: AA:BB:CC:DD:EE:FF</text>
+<text x="130" y="272" text-anchor="middle" font-size="8" font-weight="normal" fill="#6C757D">dst: Router-MAC</text>
+<rect x="400" y="55" width="180" height="56" fill="#FFE8B0" stroke="#E07B00" stroke-width="1.5" rx="8" filter="url(#shadow)"/>
+<rect x="470" y="65" width="40" height="20" fill="#E07B00" stroke="#E07B00" stroke-width="1.5" rx="3" />
+<line x1="480" y1="65" x2="476" y2="57" stroke="#E07B00" stroke-width="2"/>
+<line x1="500" y1="65" x2="504" y2="57" stroke="#E07B00" stroke-width="2"/>
+<text x="490" y="107" text-anchor="middle" font-size="11" font-weight="bold" fill="#E07B00">Router / Gateway</text>
+<rect x="400" y="121" width="180" height="38" fill="#FAE3B0" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="490" y="135" text-anchor="middle" font-size="9" font-weight="bold" fill="#212529">IP</text>
+<text x="490" y="147" text-anchor="middle" font-size="8" font-weight="normal" fill="#6C757D">IP: 192.168.1.1 (LAN)</text>
+<text x="490" y="158" text-anchor="middle" font-size="8" font-weight="normal" fill="#6C757D">NAT → öff. IP</text>
+<rect x="400" y="159" width="180" height="38" fill="#F4C2C2" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="490" y="173" text-anchor="middle" font-size="9" font-weight="bold" fill="#212529">Ethernet</text>
+<text x="490" y="185" text-anchor="middle" font-size="8" font-weight="normal" fill="#6C757D">MAC: 11:22:33:44:55:66</text>
+<rect x="400" y="197" width="180" height="38" fill="#F4C2C2" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="490" y="211" text-anchor="middle" font-size="9" font-weight="bold" fill="#212529">DSL/PPPoE</text>
+<text x="490" y="223" text-anchor="middle" font-size="8" font-weight="normal" fill="#6C757D">→ Internet</text>
+<rect x="750" y="55" width="200" height="56" fill="#D4EDDA" stroke="#28A745" stroke-width="1.5" rx="8" filter="url(#shadow)"/>
+<rect x="834" y="63" width="32" height="10" fill="#FFFFFF" stroke="#28A745" stroke-width="1.5" rx="2" />
+<rect x="860" y="66" width="4" height="4" fill="#28A745" stroke="#28A745" stroke-width="1.5" rx="2" />
+<rect x="834" y="76" width="32" height="10" fill="#FFFFFF" stroke="#28A745" stroke-width="1.5" rx="2" />
+<rect x="860" y="79" width="4" height="4" fill="#28A745" stroke="#28A745" stroke-width="1.5" rx="2" />
+<rect x="834" y="89" width="32" height="10" fill="#FFFFFF" stroke="#28A745" stroke-width="1.5" rx="2" />
+<rect x="860" y="92" width="4" height="4" fill="#28A745" stroke="#28A745" stroke-width="1.5" rx="2" />
+<text x="850" y="107" text-anchor="middle" font-size="11" font-weight="bold" fill="#28A745">Google www.google.de</text>
+<line x1="400" y1="83" x2="230" y2="83" stroke="#C0392B" stroke-width="2.5" marker-end="url(#ah_bwd)" />
+<rect x="190" y="5" width="230" height="74" fill="#FFFBE6" stroke="#E0C800" stroke-width="1.5" rx="4" />
+<text x="305" y="19" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">Ethernet: AA:BB:CC:DD:EE:FF (Unicast)</text>
+<text x="305" y="35" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">ARP Reply</text>
+<text x="305" y="51" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">Sender-MAC: 11:22:33:44:55:66</text>
+<text x="305" y="67" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">Sender-IP:  192.168.1.1</text>
+<rect x="30" y="261" width="190" height="58" fill="#FFFBE6" stroke="#E0C800" stroke-width="1.5" rx="4" />
+<text x="125" y="275" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">✓ ARP-Cache:</text>
+<text x="125" y="291" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">192.168.1.1</text>
+<text x="125" y="307" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">→ 11:22:33:44:55:66</text>
+</svg>

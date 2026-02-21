@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="440" viewBox="0 0 980 440" font-family="'Courier New', monospace" font-size="12">
+<defs>
+  <marker id="ah_r" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#C0392B"/></marker>
+</defs>
+<rect width="980" height="440" fill="#F8F9FA"/>
+<text x="490" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#212529">Routing-Entscheidung: Ziel außerhalb des Subnetzes</text>
+<text x="490" y="40" text-anchor="middle" font-size="11" font-weight="normal" fill="#6C757D">Beispiel: Google 142.250.185.67</text>
+<rect x="270" y="58" width="440" height="52" fill="#FAE3B0" stroke="#E07B00" stroke-width="1.5" rx="6" />
+<text x="490" y="74" text-anchor="middle" font-size="10" font-weight="bold" fill="#E07B00">① Ziel-IP &amp;amp; Subnetzmaske (bitweises AND)</text>
+<text x="490" y="90" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">142.250.185.67  &amp;amp;  255.255.255.0  =  142.250.185.0</text>
+<line x1="490" y1="110" x2="490" y2="140" stroke="#C0392B" stroke-width="2.5" marker-end="url(#ah_r)"/>
+<polygon points="490,140  660,170  490,200  320,170" fill="#FFFBE6" stroke="#E07B00" stroke-width="2"/>
+<text x="490" y="165" text-anchor="middle" font-size="10" font-weight="bold" fill="#212529">Ergebnis == eigene Netzadresse?</text>
+<text x="490" y="179" text-anchor="middle" font-size="10" font-weight="bold" fill="#212529">142.250.185.0 ≠ 192.168.1.0</text>
+<line x1="490" y1="200" x2="490" y2="230" stroke="#C0392B" stroke-width="2.5" marker-end="url(#ah_r)"/>
+<text x="508" y="219" text-anchor="middle" font-size="10" font-weight="bold" fill="#C0392B">NEIN ✗</text>
+<rect x="290" y="230" width="400" height="52" fill="#B8D8BE" stroke="#C0392B" stroke-width="1.5" rx="6" />
+<text x="490" y="246" text-anchor="middle" font-size="10" font-weight="bold" fill="#C0392B">② Ziel ist extern – via Default Gateway</text>
+<text x="490" y="262" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">Paket geht an 192.168.1.1 (Router)</text>
+<text x="490" y="278" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">ARP für Gateway-MAC (falls nicht im Cache)</text>
+<line x1="490" y1="282" x2="490" y2="312" stroke="#C0392B" stroke-width="2.5" marker-end="url(#ah_r)"/>
+<rect x="290" y="312" width="400" height="84" fill="#F4C2C2" stroke="#2176AE" stroke-width="1.5" rx="6" />
+<text x="490" y="328" text-anchor="middle" font-size="10" font-weight="bold" fill="#2176AE">③ Ethernet-Frame bauen</text>
+<text x="490" y="344" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">IP  dst: 142.250.185.67       ← bleibt das echte Ziel!</text>
+<text x="490" y="360" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">IP  src: 192.168.1.42</text>
+<text x="490" y="376" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">Eth dst: MAC von 192.168.1.1  ← Router-MAC (aus ARP)</text>
+<text x="490" y="392" text-anchor="middle" font-size="10" font-weight="normal" fill="#212529">Eth src: AA:BB:CC:DD:EE:FF</text>
+<rect x="30" y="402" width="920" height="28" fill="#FFF3CD" stroke="#E0A800" stroke-width="1.5" rx="6" />
+<text x="490" y="420" text-anchor="middle" font-size="10" font-weight="bold" fill="#7A5000">⚠ Eth-MAC zeigt auf den Router – IP-Zieladresse bleibt 142.250.185.67 bis Google</text>
+</svg>

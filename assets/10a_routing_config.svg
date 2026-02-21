@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="400" viewBox="0 0 980 400" font-family="'Courier New', monospace" font-size="12">
+<defs><filter id="shadow" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.15"/></filter></defs>
+<rect width="980" height="400" fill="#F8F9FA"/>
+<text x="490" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#212529">IP-Routing: Netzwerk-Konfiguration &amp;amp; Subnetz-Berechnung</text>
+<text x="490" y="40" text-anchor="middle" font-size="11" font-weight="normal" fill="#6C757D">Grundlage für jede Routing-Entscheidung auf dem PC</text>
+<rect x="30" y="58" width="360" height="295" fill="#D0E8FF" stroke="#2176AE" stroke-width="1.5" rx="8" filter="url(#shadow)"/>
+<text x="210" y="76" text-anchor="middle" font-size="12" font-weight="bold" fill="#2176AE">Netzwerk-Konfiguration</text>
+<rect x="40" y="96" width="340" height="22" fill="#FFFFFF" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="50" y="111" text-anchor="start" font-size="10" font-weight="bold" fill="#212529">Eigene IP:</text>
+<text x="370" y="111" text-anchor="end" font-size="10" font-weight="normal" fill="#6C757D">192.168.1.42</text>
+<rect x="40" y="122" width="340" height="22" fill="#E8F4FF" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="50" y="137" text-anchor="start" font-size="10" font-weight="bold" fill="#212529">Subnetzmaske:</text>
+<text x="370" y="137" text-anchor="end" font-size="10" font-weight="normal" fill="#6C757D">255.255.255.0</text>
+<rect x="40" y="148" width="340" height="22" fill="#FFFFFF" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="50" y="163" text-anchor="start" font-size="10" font-weight="bold" fill="#212529">CIDR-Notation:</text>
+<text x="370" y="163" text-anchor="end" font-size="10" font-weight="normal" fill="#6C757D">/24  (24 Bits Netzanteil)</text>
+<rect x="40" y="174" width="340" height="22" fill="#E8F4FF" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="50" y="189" text-anchor="start" font-size="10" font-weight="bold" fill="#212529">Netzadresse:</text>
+<text x="370" y="189" text-anchor="end" font-size="10" font-weight="normal" fill="#6C757D">192.168.1.0</text>
+<rect x="40" y="200" width="340" height="22" fill="#FFFFFF" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="50" y="215" text-anchor="start" font-size="10" font-weight="bold" fill="#212529">Broadcast:</text>
+<text x="370" y="215" text-anchor="end" font-size="10" font-weight="normal" fill="#6C757D">192.168.1.255</text>
+<rect x="40" y="226" width="340" height="22" fill="#E8F4FF" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="50" y="241" text-anchor="start" font-size="10" font-weight="bold" fill="#212529">Nutzbare Hosts:</text>
+<text x="370" y="241" text-anchor="end" font-size="10" font-weight="normal" fill="#6C757D">192.168.1.1 – 192.168.1.254</text>
+<rect x="40" y="252" width="340" height="22" fill="#FFFFFF" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="50" y="267" text-anchor="start" font-size="10" font-weight="bold" fill="#212529">Default Gateway:</text>
+<text x="370" y="267" text-anchor="end" font-size="10" font-weight="normal" fill="#6C757D">192.168.1.1</text>
+<rect x="40" y="278" width="340" height="22" fill="#E8F4FF" stroke="#DEE2E6" stroke-width="1.5" rx="3" />
+<text x="50" y="293" text-anchor="start" font-size="10" font-weight="bold" fill="#212529">DNS-Server:</text>
+<text x="370" y="293" text-anchor="end" font-size="10" font-weight="normal" fill="#6C757D">192.168.1.1</text>
+<text x="210" y="364" text-anchor="middle" font-size="9" font-weight="normal" fill="#6C757D">Netzadresse &amp;amp; Broadcast: nicht an Hosts vergebar</text>
+<rect x="420" y="58" width="530" height="295" fill="#F0F4FF" stroke="#7090C0" stroke-width="1.5" rx="8" filter="url(#shadow)"/>
+<text x="685" y="76" text-anchor="middle" font-size="12" font-weight="bold" fill="#4060A0">Subnetz-Berechnung: bitweises AND</text>
+<text x="685" y="100" text-anchor="middle" font-size="10" font-weight="normal" fill="#6C757D">Eigene IP &amp;amp; Maske → Netzadresse</text>
+<text x="430" y="131" text-anchor="start" font-size="10" font-weight="normal" fill="#4060A0">192.168.1.42</text>
+<text x="600" y="131" text-anchor="start" font-size="9" font-weight="normal" fill="#4060A0">11000000 . 10101000 . 00000001 . 00101010</text>
+<text x="430" y="153" text-anchor="start" font-size="10" font-weight="normal" fill="#4060A0">255.255.255.0</text>
+<text x="600" y="153" text-anchor="start" font-size="9" font-weight="normal" fill="#4060A0">11111111 . 11111111 . 11111111 . 00000000</text>
+<text x="430" y="175" text-anchor="start" font-size="10" font-weight="normal" fill="#DEE2E6">──────────────</text>
+<text x="600" y="175" text-anchor="start" font-size="9" font-weight="normal" fill="#DEE2E6">──────────────────────────────────────────────</text>
+<text x="430" y="197" text-anchor="start" font-size="10" font-weight="bold" fill="#28A745">192.168.1.0</text>
+<text x="600" y="197" text-anchor="start" font-size="9" font-weight="bold" fill="#28A745">11000000 . 10101000 . 00000001 . 00000000</text>
+<line x1="430" y1="206" x2="940" y2="206" stroke="#DEE2E6" stroke-width="1"/>
+<text x="685" y="222" text-anchor="middle" font-size="10" font-weight="bold" fill="#212529">Host-Bits (letzte 8 Bit):</text>
+<text x="432" y="234" text-anchor="start" font-size="9" font-weight="normal" fill="#7090C0">00000000</text>
+<text x="530" y="234" text-anchor="start" font-size="9" font-weight="normal" fill="#212529">192.168.1.0</text>
+<text x="660" y="234" text-anchor="start" font-size="9" font-weight="normal" fill="#6C757D">= Netzadresse     (reserviert)</text>
+<text x="432" y="251" text-anchor="start" font-size="9" font-weight="normal" fill="#7090C0">11111111</text>
+<text x="530" y="251" text-anchor="start" font-size="9" font-weight="normal" fill="#212529">192.168.1.255</text>
+<text x="660" y="251" text-anchor="start" font-size="9" font-weight="normal" fill="#6C757D">= Broadcast        (reserviert)</text>
+<text x="432" y="268" text-anchor="start" font-size="9" font-weight="normal" fill="#7090C0">00000001</text>
+<text x="530" y="268" text-anchor="start" font-size="9" font-weight="normal" fill="#212529">192.168.1.1</text>
+<text x="660" y="268" text-anchor="start" font-size="9" font-weight="normal" fill="#6C757D">= erster Host (Gateway)</text>
+<text x="432" y="285" text-anchor="start" font-size="9" font-weight="normal" fill="#7090C0">11111110</text>
+<text x="530" y="285" text-anchor="start" font-size="9" font-weight="normal" fill="#212529">192.168.1.254</text>
+<text x="660" y="285" text-anchor="start" font-size="9" font-weight="normal" fill="#6C757D">= letzter Host</text>
+</svg>
