@@ -7,9 +7,9 @@
 
   <base href="./" />
 
-  <link rel="stylesheet" href="./node_modules/reveal.js/dist/reveal.css" />
-  <link rel="stylesheet" href="./node_modules/reveal.js/dist/theme/white-contrast.css" />
-  <link rel="stylesheet" href="./node_modules/reveal.js/plugin/highlight/monokai.css" />
+  <link rel="stylesheet" href="/node_modules/reveal.js/dist/reveal.css" />
+  <link rel="stylesheet" href="/node_modules/reveal.js/dist/theme/white-contrast.css" />
+  <link rel="stylesheet" href="/node_modules/reveal.js/plugin/highlight/monokai.css" />
   <style>
     .reveal .slides section {
       font-size: 19px;
@@ -54,15 +54,15 @@
           </ul>
         </section>
 
-        <section data-markdown="./slides.md"></section>
+        <section data-markdown="/slides.md"></section>
       </section>
     </div>
   </div>
   <script type="module">
-    import Reveal from './node_modules/reveal.js/dist/reveal.esm.js';
-    import Markdown from './node_modules/reveal.js/plugin/markdown/markdown.esm.js';
-    import Highlight from './node_modules/reveal.js/plugin/highlight/highlight.esm.js';
-    import Notes from './node_modules/reveal.js/plugin/notes/notes.esm.js';
+    import Reveal from '/node_modules/reveal.js/dist/reveal.esm.js';
+    import Markdown from '/node_modules/reveal.js/plugin/markdown/markdown.esm.js';
+    import Highlight from '/node_modules/reveal.js/plugin/highlight/highlight.esm.js';
+    import Notes from '/node_modules/reveal.js/plugin/notes/notes.esm.js';
 
     let deck = new Reveal( {
       plugins: [ Markdown, Highlight, Notes ],
