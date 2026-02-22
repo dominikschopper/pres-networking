@@ -19,18 +19,20 @@
     .reveal .slides section p.center {
       text-align: center;
     }
-    .reveal .slides section img {
+    .reveal .slides section img.show-hide {
       position: absolute;
-      top: 10px;
+      top: 0;
       right: 30px;
       width: 180px;
       opacity: 0.85;
       transition: width 0.4s ease, opacity 0.4s ease;
       cursor: zoom-in;
+      z-index: 10;
 
       &:hover {
+        z-index: 10;
         width: unset;
-        z-index: 1;
+        max-height: unset;
         opacity: 1;
       }
     }
